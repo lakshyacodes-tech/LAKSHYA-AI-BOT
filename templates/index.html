@@ -1,1 +1,50 @@
-
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090f"><meta name="description" content="LAKSHYA AI — your intelligent workspace">
+<link rel="manifest" href="/static/manifest.json"><link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/style.css"><title>LAKSHYA AI</title>
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark">L<span>.</span></div><div><b>LAKSHYA<span> AI</span></b><small>INTELLIGENCE STUDIO</small></div><button class="icon-btn close-sidebar" id="closeSidebar" aria-label="Close menu">×</button></div>
+  <button class="new-chat" id="newChat"><span>＋</span> New conversation <kbd>⌘ K</kbd></button>
+  <div class="side-label">WORKSPACE</div>
+  <button class="side-link active"><span>◈</span> Assistant <i>●</i></button>
+  <button class="side-link" id="installBtn"><span>▣</span> Install app</button>
+  <div class="history-head"><span class="side-label">RECENT CHATS</span><button class="tiny-btn" id="clearHistory">Clear</button></div>
+  <div class="history-list" id="historyList"><div class="history-empty">Your conversations will appear here.</div></div>
+  <div class="sidebar-bottom">
+    <div class="owner-card"><div class="owner-avatar">L</div><div><b>LAKSHYA</b><small>Owner & Developer</small></div><span class="online-dot"></span></div>
+    <div class="socials"><a href="https://t.me/lakshyaxgod1" target="_blank" rel="noopener">Telegram ↗</a><a href="https://instagram.com/lakshyaacoree" target="_blank" rel="noopener">Instagram ↗</a></div>
+  </div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button><div class="crumb"><span>Workspace</span><b>/</b> Assistant</div><div class="top-actions"><span class="status"><i></i> SYSTEM ONLINE</span><button class="icon-btn" id="themeBtn" title="Toggle theme">◐</button><a class="profile-pill" href="https://instagram.com/lakshyaacoree" target="_blank" rel="noopener"><span class="mini-avatar">L</span><span>LAKSHYA</span></a></div></header>
+<section class="chat-area" id="chatArea">
+<div class="welcome" id="welcome">
+  <div class="eyebrow"><span></span> YOUR AI WORKSPACE <span></span></div>
+  <div class="hero-orb"><div class="orb-core">L<span>.</span></div><div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div></div>
+  <h1>Think bigger.<br><em>Create smarter.</em></h1>
+  <p class="welcome-copy">Meet your personal AI workspace. Ask anything, explore ideas,<br class="desktop-only"> and turn complex thoughts into clear results.</p>
+  <div class="prompt-grid">
+    <button class="prompt-card" data-prompt="Explain a difficult topic in simple words."><span class="prompt-icon violet">✧</span><b>Explain anything</b><small>Make complex topics simple</small><span class="card-arrow">↗</span></button>
+    <button class="prompt-card" data-prompt="Help me brainstorm creative ideas for a project."><span class="prompt-icon blue">⌁</span><b>Brainstorm ideas</b><small>Explore fresh possibilities</small><span class="card-arrow">↗</span></button>
+    <button class="prompt-card" data-prompt="Help me write clean, well-structured code."><span class="prompt-icon pink">{ }</span><b>Build with code</b><small>Plan, debug and create</small><span class="card-arrow">↗</span></button>
+    <button class="prompt-card" data-prompt="Create a practical step-by-step plan for my goal."><span class="prompt-icon gold">◎</span><b>Make a plan</b><small>Turn goals into action</small><span class="card-arrow">↗</span></button>
+  </div>
+</div>
+<div class="messages" id="messages"></div>
+</section>
+<footer class="composer-wrap"><div class="composer" id="composer">
+  <div class="attachment-preview" id="attachmentPreview" hidden><img id="previewImg" alt="Attached image"><button id="removeImage" title="Remove image">×</button></div>
+  <textarea id="messageInput" rows="1" placeholder="Message LAKSHYA AI..." aria-label="Message"></textarea>
+  <div class="composer-bottom"><div class="composer-tools"><button class="tool-btn" id="attachBtn" title="Attach image">＋ <span>Attach</span></button><input type="file" id="imageInput" accept="image/png,image/jpeg,image/webp" hidden><span class="tool-divider"></span><button class="tool-btn" id="voiceBtn" title="Voice input">⌁ <span>Voice</span></button></div><div class="send-side"><span class="enter-hint">Enter to send</span><button class="send-btn" id="sendBtn" aria-label="Send message">↑</button></div></div>
+</div><div class="disclaimer">LAKSHYA AI can make mistakes. Verify important information.</div></footer>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="/static/script.js"></script>
+</body></html>
